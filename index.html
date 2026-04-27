@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Wingo App</title>
+  <style>
+    body{
+      margin:0;
+      text-align:center;
+      font-family:sans-serif;
+      color:#00ff99;
+
+      /* 👉 এখানে photo বসানো */
+      background:url('bg.jpg') no-repeat center/cover;
+    }
+
+    h1{color:#00eaff;margin-top:20px}
+
+    .btn{
+      display:block;
+      width:80%;
+      margin:15px auto;
+      padding:15px;
+      border-radius:12px;
+      background:#0d47a1;
+      color:#00ff99;
+      font-size:18px;
+      border:2px solid #00eaff;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🔥 MY WINGO APP</h1>
+
+<p id="result">Press Signal</p>
+
+<button class="btn" onclick="signal()">SIGNAL</button>
+
+<script>
+function signal(){
+  let num=Math.floor(Math.random()*10);
+  let size=num>=5?"BIG":"SMALL";
+  let color=Math.random()>0.5?"RED":"GREEN";
+
+  document.getElementById("result").innerText=
+    num+" | "+size+" | "+color;
+}
+</script>
+
+</body>
+</html>
